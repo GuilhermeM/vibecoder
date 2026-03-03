@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vibecoder — Aprenda CSS do Zero</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../shared/styles.css">
+  <link rel="stylesheet" href="../shared/preview-styles.css">
+</head>
+<body>
+  <div class="app">
+    <div class="lesson-header">
+      <h1>CSS — Fundamentos</h1>
+      <span class="step-label" id="stepLabel"></span>
+    </div>
+    <div class="progress-bar">
+      <div class="progress-fill" id="progressFill">
+        <span class="progress-text" id="progressText"></span>
+      </div>
+    </div>
+    <div class="content-area" id="contentArea"></div>
+    <div class="bottom-bar">
+      <div class="card-info">
+        <span id="readTime"></span>
+        <span id="practiceTime"></span>
+      </div>
+      <div class="btn-group">
+        <button class="btn-back" id="btnBack" onclick="prevCard()" disabled>Voltar</button>
+        <button class="btn-next" id="btnNext" onclick="nextCard()">Avançar</button>
+      </div>
+    </div>
+  </div>
+  <script src="../shared/app.js"></script>
+  <script>loadCards('./cards.json');</script>
+</body>
+</html>

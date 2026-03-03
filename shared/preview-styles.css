@@ -1,0 +1,76 @@
+/* ============================================
+   Vibecoder — Reusable Preview Styles
+
+   These classes replace common inline styles
+   used across card previews to reduce JSON size.
+   ============================================ */
+
+/* Tag-to-result demo row (used in cards 3, 6, etc.) */
+.preview-demo-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.preview-tag-badge {
+  background: #eee;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  color: #FF7B72;
+  min-width: 70px;
+  text-align: center;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Common text sizes */
+.preview-text-xs { font-size: 10px; }
+.preview-text-sm { font-size: 12px; }
+.preview-text-md { font-size: 13px; }
+.preview-text-base { font-size: 14px; }
+.preview-text-lg { font-size: 16px; }
+.preview-text-xl { font-size: 18px; }
+.preview-text-2xl { font-size: 20px; }
+
+/* Utility */
+.preview-center { text-align: center; }
+.preview-muted { color: #888; }
+.preview-muted-sm { font-size: 10px; color: #888; margin-bottom: 2px; }
+.preview-muted-md { font-size: 12px; color: #888; margin-bottom: 2px; }
+.preview-no-margin { margin: 0; }
+.preview-mb-sm { margin-bottom: 4px; }
+.preview-mb-md { margin-bottom: 10px; }
+
+/* Success/error highlight boxes */
+.preview-success-box {
+  background: #F0FFF4;
+  border: 1px solid #2FBF71;
+  border-radius: 6px;
+  padding: 10px;
+}
+
+.preview-error-label {
+  font-size: 11px;
+  color: #EF2D56;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.preview-success-label {
+  font-size: 11px;
+  color: #2FBF71;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+/* Fieldset label floating */
+.preview-floating-label {
+  position: absolute;
+  top: -10px;
+  left: 8px;
+  background: #fff;
+  padding: 0 6px;
+  font-size: 10px;
+  color: #1a73e8;
+  font-weight: 600;
+}

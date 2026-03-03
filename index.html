@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vibecoder — Aprenda a Programar do Zero</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #FCFCFC;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 24px;
+    }
+
+    .home {
+      width: 100%;
+      max-width: 960px;
+      text-align: center;
+    }
+
+    .home h1 {
+      font-size: 32px;
+      font-weight: 800;
+      color: #161B22;
+      margin-bottom: 8px;
+    }
+
+    .home .subtitle {
+      font-size: 15px;
+      color: #8B949E;
+      margin-bottom: 48px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid #e0e3e6;
+      border-radius: 12px;
+      padding: 36px 28px 32px;
+      text-decoration: none;
+      transition: all 0.25s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+    }
+
+    .card:hover {
+      border-color: #c0c4c8;
+      transform: translateY(-4px);
+      box-shadow: 0 12px 32px rgba(0,0,0,0.08);
+    }
+
+    .card-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      font-weight: 800;
+      margin-bottom: 20px;
+      color: #fff;
+    }
+
+    .card-icon.html { background: #E44D26; }
+    .card-icon.css  { background: #2965F1; }
+    .card-icon.js   { background: #F0DB4F; color: #323330; }
+
+    .card-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: #161B22;
+      margin-bottom: 8px;
+    }
+
+    .card-desc {
+      font-size: 13px;
+      color: #484F58;
+      line-height: 1.6;
+      margin-bottom: 16px;
+    }
+
+    .card-meta {
+      font-size: 12px;
+      color: #8B949E;
+      margin-top: auto;
+    }
+
+    .badge {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      background: #2FBF71;
+      color: #fff;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 20px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    @media (max-width: 780px) {
+      .cards { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="home">
+    <h1>Vibecoder</h1>
+    <p class="subtitle">Aprenda a programar do zero — um card de cada vez.</p>
+
+    <div class="cards">
+      <a class="card" href="./html-module/">
+        <span class="badge">Comece aqui</span>
+        <div class="card-icon html">&lt;/&gt;</div>
+        <div class="card-title">Aprenda HTML</div>
+        <div class="card-desc">A base de toda página web. Aprenda tags, estrutura e semântica — é o primeiro passo para criar qualquer site.</div>
+        <div class="card-meta">33 cards</div>
+      </a>
+
+      <a class="card" href="./css-module/">
+        <div class="card-icon css">#{ }</div>
+        <div class="card-title">Aprenda CSS</div>
+        <div class="card-desc">Dê estilo às suas páginas. Cores, layout, animações e responsividade para deixar tudo bonito.</div>
+        <div class="card-meta">44 cards</div>
+      </a>
+
+      <a class="card" href="./js-module/">
+        <div class="card-icon js">JS</div>
+        <div class="card-title">Aprenda JavaScript</div>
+        <div class="card-desc">Torne suas páginas interativas. Variáveis, funções, DOM, eventos e APIs — tudo com previews ao vivo.</div>
+        <div class="card-meta">87 cards</div>
+      </a>
+    </div>
+  </div>
+</body>
+</html>

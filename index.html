@@ -41,7 +41,7 @@
 
     .cards {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 24px;
     }
 
@@ -77,9 +77,10 @@
       color: #fff;
     }
 
-    .card-icon.html { background: #E44D26; }
-    .card-icon.css  { background: #2965F1; }
-    .card-icon.js   { background: #F0DB4F; color: #323330; }
+    .card-icon.html   { background: #E44D26; }
+    .card-icon.css    { background: #2965F1; }
+    .card-icon.js     { background: #F0DB4F; color: #323330; }
+    .card-icon.liquid { background: #95BF47; }
 
     .card-title {
       font-size: 18px;
@@ -146,6 +147,13 @@
         <div class="card-title">Aprenda JavaScript</div>
         <div class="card-desc">Torne suas páginas interativas. Variáveis, funções, DOM, eventos e APIs — tudo com previews ao vivo.</div>
         <div class="card-meta">87 cards</div>
+      </a>
+
+      <a class="card" href="./liquid-module/">
+        <div class="card-icon liquid">{% %}</div>
+        <div class="card-title">Aprenda Liquid</div>
+        <div class="card-desc">A linguagem de templates do Shopify. Aprenda objetos, tags, filtros e como construir temas de loja.</div>
+        <div class="card-meta">244 cards</div>
       </a>
     </div>
   </div>

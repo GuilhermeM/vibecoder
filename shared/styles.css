@@ -427,6 +427,22 @@ body {
 .param { color: var(--syn-param); }
 
 /* ============================================
+   Syntax Highlighting — Terminal (Liquid)
+   ============================================ */
+
+.lq-delim { color: var(--syn-unit); font-weight: 500; }
+.lq-obj { color: var(--syn-attr); }
+.lq-prop { color: var(--syn-text); }
+.lq-tag { color: var(--syn-tag); }
+.lq-filter { color: var(--syn-function); }
+.lq-str { color: var(--syn-value); }
+.lq-num { color: var(--syn-unit); }
+.lq-op { color: var(--syn-tag); }
+.lq-bool { color: var(--syn-unit); }
+.lq-pipe { color: var(--syn-function); font-weight: 500; }
+.lq-comment { color: var(--syn-comment); font-style: italic; }
+
+/* ============================================
    Preview Card (right panel)
    ============================================ */
 

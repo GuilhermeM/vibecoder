@@ -33,6 +33,13 @@ _VIBE/
 │   ├── index.html              ← Módulo JavaScript (87 cards)
 │   └── cards.json              ← Conteúdo dos 87 cards
 │
+├── liquid-module/
+│   ├── index.html              ← Módulo Shopify Liquid (244 cards planejados, 14 implementados)
+│   ├── cards.json              ← Conteúdo dos cards
+│   ├── mock-store.js           ← Dados mock de loja Shopify (product, cart, customer, etc.)
+│   └── liquid-engine.js        ← LiquidJS setup + filtros custom Shopify + renderCard override
+│
+├── liquid-module-curriculum.md ← Currículo completo do módulo Liquid (244 cards)
 ├── html-cards-conteudo.md      ← Rascunho de conteúdo dos cards (v1)
 ├── section.svg                 ← Design original (Figma)
 ├── Conteúdo - Vibecoder SOP.pdf ← Ementa do curso
@@ -51,6 +58,7 @@ cd _VIBE && npx serve .
 - Módulo HTML: `http://localhost:3000/html-module/`
 - Módulo CSS: `http://localhost:3000/css-module/`
 - Módulo JavaScript: `http://localhost:3000/js-module/`
+- Módulo Liquid: `http://localhost:3000/liquid-module/`
 
 ---
 
